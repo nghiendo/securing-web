@@ -1,0 +1,354 @@
+﻿[
+    {
+        "Number":  1,
+        "Title":  "2021 Threat Predictions Report",
+        "Filename":  "",
+        "Status":  "no public pdf",
+        "SourceType":  "",
+        "SourceUrl":  "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/2021-threat-predictions-report/"
+    },
+    {
+        "Number":  2,
+        "Title":  "SonicWall Cyber Threat Report",
+        "Filename":  "",
+        "Status":  "no public pdf",
+        "SourceType":  "",
+        "SourceUrl":  "https://www.sonicwall.com/medialibrary/en/white-paper/2023-cyber-threat-report.pdf"
+    },
+    {
+        "Number":  3,
+        "Title":  "Systematic review of common web-application vulnerabilities",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.55041/ijsrem17487"
+    },
+    {
+        "Number":  4,
+        "Title":  "An indirect eavesdropping attack of keystrokes on touch screen through acoustic sensing",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/tmc.2019.2947468"
+    },
+    {
+        "Number":  5,
+        "Title":  "A privacy-aware and incremental defense method against GAN-based poisoning attack",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/tcss.2023.3263241"
+    },
+    {
+        "Number":  6,
+        "Title":  "Dynamic event-triggered security control for networked control systems with cyber-attacks: A model predictive control approach",
+        "Filename":  "",
+        "Status":  "no public pdf",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1016/j.ins.2022.08.093"
+    },
+    {
+        "Number":  7,
+        "Title":  "Literature survey on SQL injection detection and prevention techniques",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1080/09720510.2019.1580904"
+    },
+    {
+        "Number":  8,
+        "Title":  "Towards public verifiable and forward-privacy encrypted search by using blockchain",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/tdsc.2022.3173291"
+    },
+    {
+        "Number":  9,
+        "Title":  "Network intrusion detection for cyber security using unsupervised deep learning approaches",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/naecon.2017.8268746"
+    },
+    {
+        "Number":  10,
+        "Title":  "Web Application Firewall Using Character-Level Convolutional Neural Network",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/cspa.2018.8368694"
+    },
+    {
+        "Number":  11,
+        "Title":  "SQLIML: A comprehensive analysis for SQL injection detection using multiple supervised and unsupervised learning schemes",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/s42979-022-01626-8"
+    },
+    {
+        "Number":  12,
+        "Title":  "Detection of cross-site scripting (XSS) attacks using machine learning techniques: A review",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/s10462-023-10433-3"
+    },
+    {
+        "Number":  13,
+        "Title":  "Introduction to web terminology and web application attacks",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1016/b978-1-59749-543-1.00011-6"
+    },
+    {
+        "Number":  14,
+        "Title":  "Efficient web application vulnerabilities detection model",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1201/9781003340867-29"
+    },
+    {
+        "Number":  15,
+        "Title":  "An OWASP top ten driven survey on web application protection methods",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/978-3-030-68887-5_14"
+    },
+    {
+        "Number":  16,
+        "Title":  "A systematic literature review on phishing website detection techniques",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1016/j.jksuci.2023.01.004"
+    },
+    {
+        "Number":  17,
+        "Title":  "Safe consensus control of cooperative-competitive multi-agent systems via differential privacy",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.14736/kyb-2022-3-0426"
+    },
+    {
+        "Number":  18,
+        "Title":  "Improving physical layer security of uplink NOMA via energy harvesting jammers",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/tifs.2020.3023277"
+    },
+    {
+        "Number":  19,
+        "Title":  "Prevention of SQL Injection Using a Comprehensive Input Sanitization Methodology",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.3233/atde221269"
+    },
+    {
+        "Number":  20,
+        "Title":  "A survey paper on cross-site scripting (XSS)",
+        "Filename":  "",
+        "Status":  "no public pdf",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.2139/ssrn.4345682"
+    },
+    {
+        "Number":  21,
+        "Title":  "Vulnerability detection with K-nearest neighbor and naive Bayes method using machine learning",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.29099/ijair.v7i1.795"
+    },
+    {
+        "Number":  22,
+        "Title":  "Query Parse Tree Based SQL Injection Detection System for Web Applications",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/icctide.2016.7725367"
+    },
+    {
+        "Number":  23,
+        "Title":  "SQL injection attacks detection and prevention based on neuro-fuzzy technique",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/978-3-030-31129-2_66"
+    },
+    {
+        "Number":  24,
+        "Title":  "LSTM-based SQL injection detection method for intelligent transportation systems",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/tvt.2019.2893675"
+    },
+    {
+        "Number":  25,
+        "Title":  "Prevention and detection of SQL injection attacks using generic decryption",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/978-981-15-4218-3_16"
+    },
+    {
+        "Number":  26,
+        "Title":  "A novel method to detect and prevent SQLIA using ontology to cloud web security",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/s11277-020-07243-z"
+    },
+    {
+        "Number":  27,
+        "Title":  "Prevention and detection of SQL injection using query tokenization",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/978-981-15-4218-3_17"
+    },
+    {
+        "Number":  28,
+        "Title":  "CODDLE: Code-injection detection with deep learning",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/access.2019.2939870"
+    },
+    {
+        "Number":  29,
+        "Title":  "Detection and defending the XSS attack using novel hybrid stacking ensemble learning-based DNN approach",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1016/j.dcan.2022.09.024"
+    },
+    {
+        "Number":  30,
+        "Title":  "GraphXSS: An efficient XSS payload detection approach based on graph convolutional network",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1016/j.cose.2021.102597"
+    },
+    {
+        "Number":  31,
+        "Title":  "Novel data augmentation technique and deep learning model for web application security",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/access.2021.3125785"
+    },
+    {
+        "Number":  32,
+        "Title":  "CNN-based approach to the detection of SQL injection attacks",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/icis46139.2019.8940196"
+    },
+    {
+        "Number":  33,
+        "Title":  "Web attacks detection using stacked generalization ensemble for LSTMs and word embedding",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1016/j.procs.2022.12.070"
+    },
+    {
+        "Number":  34,
+        "Title":  "Deep neural network-based SQL injection detection method",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1155/2022/4836289"
+    },
+    {
+        "Number":  35,
+        "Title":  "SQL injection and its detection using machine learning algorithms and BERT",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/978-3-031-28975-0_1"
+    },
+    {
+        "Number":  36,
+        "Title":  "Deep learning technique-enabled web application firewall for the detection of web attacks",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.3390/s23042073"
+    },
+    {
+        "Number":  37,
+        "Title":  "SQL-Injection-Extend",
+        "Filename":  "",
+        "Status":  "no public pdf",
+        "SourceType":  "",
+        "SourceUrl":  "https://www.kaggle.com/datasets/alextrinity/sqlinjectionextend"
+    },
+    {
+        "Number":  38,
+        "Title":  "Data Set CSIC 2010",
+        "Filename":  "",
+        "Status":  "no public pdf",
+        "SourceType":  "",
+        "SourceUrl":  "https://www.isi.csic.es/dataset/HTTP"
+    },
+    {
+        "Number":  39,
+        "Title":  "HTTP Data Set CSIC 2010",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/978-3-642-16120-9_15"
+    },
+    {
+        "Number":  40,
+        "Title":  "Auto-Encoder LSTM methods anomaly-based web applications firewall",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.36227/techrxiv.15135468"
+    },
+    {
+        "Number":  41,
+        "Title":  "A CNN-based approach to the detection of SQL injection attacks",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1109/icis46139.2019.8940196"
+    },
+    {
+        "Number":  42,
+        "Title":  "Detection of SQL injection based on artificial neural network",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1016/j.knosys.2020.105528"
+    },
+    {
+        "Number":  43,
+        "Title":  "Detection of SQL injection attack using neural networks",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1007/978-3-030-58124-4_27"
+    },
+    {
+        "Number":  44,
+        "Title":  "A novel architecture for web-based attack detection using convolutional neural network",
+        "Filename":  "",
+        "Status":  "not found",
+        "SourceType":  "",
+        "SourceUrl":  "https://doi.org/10.1016/j.cose.2020.102096"
+    }
+]
